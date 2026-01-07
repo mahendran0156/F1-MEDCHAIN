@@ -1,0 +1,77 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "C:\\Users\\Star\\Desktop\\f1-medchain\\contracts\\contracts\\HardhatOnlyFederatedLearninf.sol": {
+      "lastModificationDate": 1767412928857,
+      "contentHash": "220a77dce85671a3954a632c3f307430",
+      "sourceName": "contracts/HardhatOnlyFederatedLearninf.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "HardhatOnlyFederatedLearning"
+      ]
+    },
+    "C:\\Users\\Star\\Desktop\\f1-medchain\\contracts\\contracts\\HardhatOnlyModelRegistry.sol": {
+      "lastModificationDate": 1767412882950,
+      "contentHash": "704820c283611cb6f5b0829ae9d02557",
+      "sourceName": "contracts/HardhatOnlyModelRegistry.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "HardhatOnlyModelRegistry"
+      ]
+    }
+  }
+}

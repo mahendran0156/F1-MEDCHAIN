@@ -1,0 +1,10 @@
+{
+  "extends": [
+    "development"
+  ],
+  "hints": {
+    "axe/forms": "off",
+    "css-prefix-order": "off",
+    "typescript-config/consistent-casing": "off"
+  }
+}
